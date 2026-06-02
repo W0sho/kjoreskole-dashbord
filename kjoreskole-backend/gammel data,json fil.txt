@@ -1,0 +1,18 @@
+{
+    "timer": [
+        {
+            "elev": "Ola Nordmann",
+            "l\u00c3\u00a6rer": "Per L\u00c3\u00a6rer",
+            "bil_id": 1,
+            "start": "2026-06-01T10:00:00",
+            "slutt": "2026-06-01T11:00:00"
+        },
+        {
+            "elev": "Kari Nordmann",
+            "l\u00c3\u00a6rer": "Per L\u00c3\u00a6rer",
+            "bil_id": 2,
+            "start": "2026-06-01T12:00:00",
+            "slutt": "2026-06-01T13:00:00"
+        }
+    ]
+}
